@@ -1,0 +1,8 @@
+gradio==4.44.1
+transformers
+datasets
+accelerate
+bitsandbytes
+sentencepiece
+protobuf
+huggingface_hub
